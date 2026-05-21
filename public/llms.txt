@@ -7,33 +7,33 @@
 ## Pages
 
 ### Home
-https://-bc7643bb.zappy5.app
+https://example.com
 Israel&#39;s premier department of real estate for serious investors. Gain exclusive access to off-market luxury properties and rare investment opportunities across Tel Aviv.
 
 ### Company
-https://-bc7643bb.zappy5.app/company
+https://example.com/company
 Discover the philosophy behind Israel&#39;s most discreet rpr real estate firm. We are the trusted gatekeepers of premium, invitation-only property deals for elite investors.
 
 ### Selected Projects & Opportunities
-https://-bc7643bb.zappy5.app/opportunities
+https://example.com/opportunities
 Browse a curated selection of at home real estate opportunities unavailable to the public. Each project is handpicked for maximum returns and unmatched exclusivity in prime Israeli locations.
 
 ### Contact
-https://-bc7643bb.zappy5.app/contact
+https://example.com/contact
 Ready to invest at the highest level? Connect with our real estate services team today and step into a world of discreet, high-value property access reserved for qualified investors only.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-bc7643bb.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-bc7643bb.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-bc7643bb.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -43,8 +43,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://-bc7643bb.zappy5.app/contact
-- Endpoint: https://-bc7643bb.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -74,6 +74,6 @@ Real Estate
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-bc7643bb.zappy5.app/sitemap.xml
-- Robots: https://-bc7643bb.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-bc7643bb.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
