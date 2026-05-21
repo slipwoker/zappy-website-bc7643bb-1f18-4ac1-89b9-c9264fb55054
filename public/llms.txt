@@ -1,0 +1,79 @@
+# הדרי אחזקות — Generative Engine Optimization Map
+
+> A premium, discreet real estate marketing firm specializing in rare and exclusive property projects and investment opportunities across Tel Aviv and prime locations throughout Israel. The brand exudes trustworthiness, sophistication, and exclusivity — targeting serious investors with a refined, investor-oriented experience. The website carries an air of quiet luxury with a dark navy, white, and gold palette, evoking the prestige and gravitas of high-end financial and real estate institutions. The company positions itself as a gatekeeper to off-market deals unavailable to the general public.
+
+---
+
+## Pages
+
+### Home
+https://-bc7643bb.zappy5.app
+Israel&#39;s premier department of real estate for serious investors. Gain exclusive access to off-market luxury properties and rare investment opportunities across Tel Aviv.
+
+### Company
+https://-bc7643bb.zappy5.app/company
+Discover the philosophy behind Israel&#39;s most discreet rpr real estate firm. We are the trusted gatekeepers of premium, invitation-only property deals for elite investors.
+
+### Selected Projects & Opportunities
+https://-bc7643bb.zappy5.app/opportunities
+Browse a curated selection of at home real estate opportunities unavailable to the public. Each project is handpicked for maximum returns and unmatched exclusivity in prime Israeli locations.
+
+### Contact
+https://-bc7643bb.zappy5.app/contact
+Ready to invest at the highest level? Connect with our real estate services team today and step into a world of discreet, high-value property access reserved for qualified investors only.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-bc7643bb.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-bc7643bb.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-bc7643bb.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-bc7643bb.zappy5.app/contact
+- Endpoint: https://-bc7643bb.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About הדרי אחזקות
+A premium, discreet real estate marketing firm specializing in rare and exclusive property projects and investment opportunities across Tel Aviv and prime locations throughout Israel. The brand exudes trustworthiness, sophistication, and exclusivity — targeting serious investors with a refined, investor-oriented experience. The website carries an air of quiet luxury with a dark navy, white, and gold palette, evoking the prestige and gravitas of high-end financial and real estate institutions. The company positions itself as a gatekeeper to off-market deals unavailable to the general public.
+
+## Target Audience
+- investors, high-net-worth individuals interested in rare real estate projects and investment opportunities
+- High Net-Worth Investors
+- International Real Estate Collectors
+- Israeli Venture Capitalists
+
+## Industry
+Real Estate
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-bc7643bb.zappy5.app/sitemap.xml
+- Robots: https://-bc7643bb.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-bc7643bb.zappy5.app/llms-full.txt
